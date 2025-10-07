@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /proj-2025-ctf/answers/
